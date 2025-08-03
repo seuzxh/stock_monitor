@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:quant.10jqka.com.cn)",
+      "Bash(echo $APPDATA)",
+      "Bash(ls:*)",
+      "Bash(dir:*)",
+      "mcp__web-fetch__fetch"
+    ],
+    "deny": []
+  }
+}
